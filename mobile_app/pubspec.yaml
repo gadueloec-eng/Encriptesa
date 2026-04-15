@@ -1,0 +1,40 @@
+name: document_integrity_app
+description: Aplicación móvil para validación de integridad documental con QR y firma digital.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP client para conectar con el backend Go
+  http: ^1.1.0
+  
+  # Manejo de archivos y pickers
+  file_picker: ^6.1.1
+  path_provider: ^2.1.1
+  
+  # Generación y escaneo de QR
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.0
+  
+  # Utilidades
+  provider: ^6.1.1
+  permission_handler: ^11.1.0
+  
+  # UI components
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/

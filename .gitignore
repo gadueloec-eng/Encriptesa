@@ -1,0 +1,60 @@
+```
+# Dependencies
+vendor/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+bin/
+dist/
+build/
+target/
+
+# Go specific
+*.mod
+*.sum
+!go.mod
+!go.sum
+
+# Mobile app (Flutter) specific
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/*.apk
+mobile_app/*.ipa
+mobile_app/*.aab
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+```
